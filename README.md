@@ -26,8 +26,8 @@ recorded trades. A curve becomes a buy once it is mature enough that the
 launch dump is usually over, its tape shows accelerating buy pressure (net
 SOL flowing in, several distinct buyers, the price up over the window and
 sitting near the window high) and its real SOL reserves sit in a sane band.
-The first buy is small; the position is pyramided into strength only, up to
-a fixed stake of 0.5 SOL. A position is sold whole on the first of a stop
+The first buy is the whole stake (0.15 SOL); the position is never
+pyramided. A position is sold whole on the first of a stop
 loss against cost, a trailing stop from its best close value, a fade (net SOL
 flowing out over a short window), one very large recorded sell, or a time
 limit. A curve that completes is closed by the replay itself. At most 5
